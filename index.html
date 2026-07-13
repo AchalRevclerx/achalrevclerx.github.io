@@ -158,6 +158,8 @@
 
   /* ---------- Work / app showcase ---------- */
   .apps{ display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  .apps-3{ grid-template-columns:1fr 1fr 1fr; gap:24px; }
+  @media (max-width:1000px){ .apps-3{ grid-template-columns:1fr; max-width:520px; margin-left:auto; margin-right:auto; } }
   .app-card{
     background:var(--bg-soft); border:1px solid var(--line); border-radius:28px;
     padding:36px 32px; display:flex; flex-direction:column; align-items:center; text-align:center;
@@ -196,6 +198,7 @@
 
   .screen-fanfliks{ background:linear-gradient(160deg,#7C3AED 0%, #DB2777 55%, #F97316 100%); }
   .screen-amp{ background:linear-gradient(160deg,#1E63B4 0%, #4F46E5 60%, #7C3AED 100%); }
+  .screen-creator{ background:linear-gradient(160deg,#0EA5A9 0%, #4F46E5 60%, #7C3AED 100%); }
 
   .app-card h3{ font-size:24px; font-weight:800; letter-spacing:-0.02em; margin-top:30px; }
   .app-tagline{ font-size:13px; font-weight:600; color:var(--accent); margin-top:4px; }
@@ -326,11 +329,11 @@
   <section id="work" class="wrap">
     <div class="section-head reveal">
       <div class="kicker">Selected work</div>
-      <div class="section-title">Apps I've shipped</div>
-      <p class="section-note">Built end to end — React Native on the front, .NET Core &amp; databases on the back. Both are downloadable right now.</p>
+      <div class="section-title">Projects I've built</div>
+      <p class="section-note">Three products across mobile and desktop — built end to end with React Native, .NET Core, and the databases behind them.</p>
     </div>
 
-    <div class="apps">
+    <div class="apps apps-3">
 
       <!-- Fanfliks -->
       <article class="app-card reveal">
@@ -366,7 +369,33 @@
         <div class="stack"><span>Angular</span><span>C# / .NET</span><span>MongoDB</span><span>SQL Server</span></div>
         <div class="store-row">
           <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.mindmatrix.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.2 13 12 3.6 21.8a1 1 0 0 1-.6-.9V3.1a1 1 0 0 1 .6-.9Zm11 8.6 3-1.7-11-6.3 8 8Zm0 2.4-8 8 11-6.3-3-1.7Zm4.9-2.8 2.3 1.3c.9.5.9 1.8 0 2.3l-2.3 1.3-3.3-1.9 3.3-1.9Z"/></svg>Google Play</a>
-          <a class="store-btn" href="https://apps.apple.com/us/iphone/search?term=mindmatrix" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .7 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.6.7 2.8.7c1.2 0 1.9-1.1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.4s-2.4-.9-2.4-3.9ZM14.3 5.9c.6-.8 1-1.8.9-2.9-.9 0-2 .6-2.6 1.4-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2Z"/></svg>App Store</a>
+          <a class="store-btn" href="https://apps.apple.com/us/app/mindmatrix-inc/id1549827432" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .7 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.6.7 2.8.7c1.2 0 1.9-1.1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.4s-2.4-.9-2.4-3.9ZM14.3 5.9c.6-.8 1-1.8.9-2.9-.9 0-2 .6-2.6 1.4-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2Z"/></svg>App Store</a>
+          <a class="store-btn" href="https://github.com/MindMatrix/AMP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5Z"/></svg>AMP Core</a>
+          <a class="store-btn" href="https://github.com/MindMatrix/AMPProjects" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5Z"/></svg>AMP Projects</a>
+        </div>
+      </article>
+
+      <!-- Creator Suite -->
+      <article class="app-card reveal">
+        <div class="phone">
+          <div class="screen screen-creator">
+            <div class="screen-top">9:41 &nbsp; Creator Suite</div>
+            <div class="screen-title">Workflow</div>
+            <div class="screen-body">
+              <span class="sk-pill">Desktop app</span>
+              <div class="sk-card"><div class="sk-thumb"></div><div class="sk-lines"><div class="sk-line" style="width:78%"></div><div class="sk-line" style="width:50%"></div></div></div>
+              <div class="sk" style="height:84px;"></div>
+              <div class="sk-card"><div class="sk-thumb"></div><div class="sk-lines"><div class="sk-line" style="width:64%"></div><div class="sk-line" style="width:46%"></div></div></div>
+              <div class="sk-card"><div class="sk-thumb"></div><div class="sk-lines"><div class="sk-line" style="width:70%"></div><div class="sk-line" style="width:40%"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <h3>Creator Suite</h3>
+        <div class="app-tagline">Creator tools · Desktop app</div>
+        <p>A desktop application built for content creators, providing tools to manage and streamline their content workflow.</p>
+        <div class="stack"><span>React</span><span>.NET Core</span><span>MongoDB</span></div>
+        <div class="store-row">
+          <a class="store-btn" href="https://github.com/AchalRevclerx/CreatorSuite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5Z"/></svg>GitHub</a>
         </div>
       </article>
 
