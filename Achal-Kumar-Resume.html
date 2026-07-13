@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achal Kumar - Mobile App Developer - Resume</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  body{
+    font-family:'Inter', Arial, Helvetica, sans-serif;
+    color:#111; line-height:1.5; background:#f2f2f5; font-size:13.5px;
+  }
+  .print-hint{
+    max-width:820px; margin:16px auto 0; padding:11px 18px; border-radius:8px;
+    background:#EEF0FF; color:#3A34B8; font-size:13px; text-align:center;
+  }
+  .print-hint b{ font-weight:700; }
+
+  .page{ max-width:820px; margin:16px auto 40px; background:#fff; padding:44px 52px; box-shadow:0 10px 40px -14px rgba(0,0,0,0.2); }
+
+  header{ text-align:center; border-bottom:1.5px solid #111; padding-bottom:14px; margin-bottom:18px; }
+  h1{ font-size:26px; font-weight:800; letter-spacing:0.02em; }
+  .role{ font-size:14px; font-weight:600; color:#333; margin-top:3px; }
+  .contact{ margin-top:9px; font-size:12px; color:#333; }
+  .contact a{ color:#333; text-decoration:none; }
+  .contact span{ white-space:nowrap; }
+  .sep{ color:#aaa; margin:0 6px; }
+
+  section{ margin-top:17px; }
+  h2{
+    font-size:12.5px; font-weight:800; letter-spacing:0.09em; text-transform:uppercase;
+    color:#111; border-bottom:1px solid #ccc; padding-bottom:4px; margin-bottom:9px;
+  }
+  p{ font-size:13px; }
+
+  .row{ display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:2px; }
+  .row .title{ font-size:14px; font-weight:700; }
+  .row .title .org{ font-weight:600; }
+  .row .meta{ font-size:12.5px; font-weight:600; color:#444; }
+  .sub{ font-size:12px; color:#555; font-style:italic; margin-top:1px; }
+
+  ul{ margin:6px 0 0 17px; }
+  li{ font-size:12.8px; margin-bottom:4px; }
+
+  .skills p{ font-size:12.8px; margin-bottom:4px; }
+  .skills b{ font-weight:700; }
+
+  .block + .block{ margin-top:12px; }
+  .links{ font-size:12px; margin-top:2px; }
+  .links a{ color:#111; text-decoration:none; }
+
+  @media print{
+    @page{ size:A4; margin:13mm; }
+    body{ background:#fff; font-size:11pt; }
+    .print-hint{ display:none; }
+    .page{ box-shadow:none; margin:0; max-width:none; padding:0; }
+    a{ color:#111; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-hint">Tip: press <b>Ctrl/Cmd + P</b> &rarr; <b>Save as PDF</b> to export this resume. (This banner is hidden in the PDF.)</div>
+
+<div class="page">
+
+  <header>
+    <h1>ACHAL KUMAR</h1>
+    <div class="role">Mobile App Developer | React Native &amp; .NET Core</div>
+    <div class="contact">
+      <span>Mohali, Punjab, India</span><span class="sep">|</span>
+      <span>+91 9523144599</span><span class="sep">|</span>
+      <span>WhatsApp: +91 6204147990</span><br>
+      <a href="mailto:kumarachal104@gmail.com">kumarachal104@gmail.com</a><span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/achalkumar15">linkedin.com/in/achalkumar15</a><span class="sep">|</span>
+      <a href="https://github.com/AchalRevclerx">github.com/AchalRevclerx</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>Mobile App Developer with 2.5 years of experience building cross-platform mobile applications using React Native,
+    backed by .NET Core APIs, C#, MongoDB, and SQL Server. Experienced in owning features end to end — REST API design, data
+    modelling, and UI implementation — and delivering to production, with two applications live on the Apple App Store and
+    Google Play. Also works across Angular and TypeScript on a large enterprise sales-enablement platform. Strong focus on
+    clean, performant, and maintainable code.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <p><b>Mobile Development:</b> React Native, Cross-Platform (iOS &amp; Android), Capacitor</p>
+    <p><b>Backend:</b> .NET Core, C#, REST APIs, API Integration</p>
+    <p><b>Frontend:</b> Angular, TypeScript, JavaScript, HTML, CSS</p>
+    <p><b>Databases:</b> MongoDB, SQL Server (SSMS), MySQL, Oracle</p>
+    <p><b>Programming Languages:</b> C#, JavaScript, TypeScript, Java, Python</p>
+    <p><b>Tools &amp; Practices:</b> Git, Visual Studio, Agile, Debugging, Version Control</p>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Software Developer <span class="org">- Revclerx</span></div>
+        <div class="meta">Apr 2024 - Present</div>
+      </div>
+      <div class="sub">Mohali, Punjab, India</div>
+      <ul>
+        <li>Build and maintain production mobile applications end to end, spanning the React Native client, .NET Core APIs, and a MongoDB / SQL Server data layer.</li>
+        <li>Developed and shipped Fanfliks, a gamified student-engagement app (events, RSVP/check-in, points system, social feed) - live on iOS and Android.</li>
+        <li>Contribute to the Mindmatrix AMP companion app across a multi-module suite (Angular frontend, C#/.NET backend), delivering features including the course catalog module and core CRM tooling.</li>
+        <li>Implemented cross-platform features such as infinite-scroll lists, category and sort filtering, and API integrations aligned to backend contracts.</li>
+        <li>Collaborated with backend and QA teams to debug, optimize, and release updates to the app stores.</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Software Developer Intern</div>
+        <div class="meta">Dec 2021 - Aug 2022</div>
+      </div>
+      <ul>
+        <li>Built a Hospital Management System web application using HTML, CSS, JavaScript, and Python with a MySQL database.</li>
+        <li>Built a Distributor Management System web application using HTML, CSS, JavaScript, and Java with an Oracle database.</li>
+        <li>Gained hands-on experience in full-stack development, relational database design, and application deployment.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Fanfliks</div>
+        <div class="meta">React Native, .NET Core, MongoDB</div>
+      </div>
+      <p>Student-engagement platform that drives attendance at school and college sports events through a gamified points
+      system and an Instagram-style social feed. Built the React Native mobile client and the .NET Core API handling
+      authentication, event management, and points logic. Live on iOS and Android.</p>
+      <div class="links">Google Play: play.google.com/store/apps/details?id=com.fanfliks.app.prod &nbsp;|&nbsp; App Store: apps.apple.com/us/app/fanfliks/id6743701011</div>
+    </div>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Mindmatrix AMP</div>
+        <div class="meta">Angular, C#/.NET, MongoDB, SQL Server</div>
+      </div>
+      <p>Companion mobile app for the Mindmatrix AMP sales-enablement platform - create contacts and opportunities on the go,
+      track priority leads via a live feed, and manage social outreach. Delivered features including the course catalog module
+      within a multi-module enterprise suite. Live on iOS and Android.</p>
+      <div class="links">Google Play: play.google.com/store/apps/details?id=com.mindmatrix.app</div>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Education</h2>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Master of Computer Applications (MCA)</div>
+        <div class="meta">Sep 2022 - Jul 2024</div>
+      </div>
+      <div class="sub">Lovely Professional University, Punjab</div>
+    </div>
+
+    <div class="block">
+      <div class="row">
+        <div class="title">Bachelor of Computer Applications (BCA)</div>
+        <div class="meta">Aug 2018 - Dec 2021</div>
+      </div>
+      <div class="sub">Patliputra University, Patna</div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
